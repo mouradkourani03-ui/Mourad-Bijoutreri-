@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mourad Jewelry AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#101010;color:white;
+font-family:Arial,sans-serif;text-align:center
+}
+header{padding:30px;background:#171717}
+h1{color:#d4af37}
+main{padding:25px}
+.card{
+background:#202020;border:1px solid #a88932;
+border-radius:15px;padding:25px;margin:15px 0
+}
+button{
+background:#d4af37;color:#111;border:0;
+padding:14px 25px;border-radius:10px;
+font-size:16px;font-weight:bold
+}
+</style>
+</head>
+<body>
+<header>
+<h1>💎 Mourad Jewelry AI</h1>
+<p>عالم المجوهرات والذهب الذكي</p>
+</header>
+<main>
+<div class="card">
+<h2>مرحبا بك في متجر مراد</h2>
+<p>اكتشف عالم المجوهرات بتصميم فاخر</p>
+<button onclick="alert('مرحبا بك في Mourad Jewelry AI')">
+ابدأ الآن
+</button>
+</div>
+<div class="card">
+<h2>💍 متجر المجوهرات</h2>
+<p>اكتشف أجمل التصاميم</p>
+</div>
+<div class="card">
+<h2>🤖 الذكاء الاصطناعي</h2>
+<p>مساعدك الذكي في عالم الذهب والمجوهرات</p>
+</div>
+<div class="card">
+<h2>📊 إدارة المحل</h2>
+<p>إدارة المنتجات والمبيعات والمخزون</p>
+</div>
+</main>
+</body>
+</html>
